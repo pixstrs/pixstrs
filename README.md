@@ -26,6 +26,8 @@ message in atabook or straw if u want to send smth anonymously.
 
 oomfs that are mentioned in my profile can sit whnvr i put dniuf
 
+art by: @wilsjacket on twt
+
  </details>
 
   <details>
